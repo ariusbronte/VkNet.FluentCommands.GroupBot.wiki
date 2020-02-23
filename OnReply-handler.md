@@ -10,8 +10,10 @@ commands.OnReply("^ping$", new[] {"pong1", "pong2", "pong3"});
 _*applies to all triggers._
 
 Triggered on all incoming reply messages or if no command is found. **Is not required**.
-```
+``` C#
 commands.OnReply("reply command not found");
+// or
+commands.OnText(new[] {"reply command not found", "what?", "use help command!"});
 ```
 
 # Options
