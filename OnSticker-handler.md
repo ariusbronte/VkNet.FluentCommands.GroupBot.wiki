@@ -19,9 +19,9 @@ commands.OnSticker(new[] {"it`s sticker!", "sticker triggered"});
 # Options
 You can configure the logic for a specific conversation.
 ``` C#
-commands.OnText((2_000_000_000 + 1, 163), "orejas");
-commands.OnText((2_000_000_000 + 2, 163), "rightfully");
-commands.OnText((2_000_000_000 + 3, 63), "ha-ha like!");
+commands.OnSticker((2_000_000_000 + 1, 163), "orejas");
+commands.OnSticker((2_000_000_000 + 2, 163), "rightfully");
+commands.OnSticker((2_000_000_000 + 3, 63), "ha-ha like!");
 ```
 
 # Extended
