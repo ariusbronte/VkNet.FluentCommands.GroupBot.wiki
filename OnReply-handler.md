@@ -13,7 +13,7 @@ Triggered on all incoming reply messages or if no command is found. **Is not req
 ``` C#
 commands.OnReply("reply command not found");
 // or
-commands.OnText(new[] {"reply command not found", "what?", "use help command!"});
+commands.OnReply(new[] {"reply command not found", "what?", "use help command!"});
 ```
 
 # Options
