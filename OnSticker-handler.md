@@ -27,7 +27,7 @@ commands.OnText((2_000_000_000 + 3, 63), "ha-ha like!");
 # Extended
 You can set your own trigger processing logic.
 ``` C#
-commands.OnText(163, async (api, message, token) =>
+commands.OnSticker(163, async (api, message, token) =>
 {
     await api.Messages.SendAsync(new MessagesSendParams
     {
