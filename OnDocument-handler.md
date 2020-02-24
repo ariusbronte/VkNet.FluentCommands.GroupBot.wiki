@@ -5,7 +5,7 @@ commands.OnDocument("document");
 ```
 Triggers a document and and sends randomly from the array word.
 ``` C#
-commands.OnDocument("sounds great", "pleasant voice!");
+commands.OnDocument("thank", "best doc!");
 ```
 
 # Extended
