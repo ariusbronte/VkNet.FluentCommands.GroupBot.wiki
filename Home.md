@@ -51,5 +51,3 @@ Start receiving messages.
 ``` C#
 await commands.ReceiveMessageAsync();
 ```
-
-See the [wiki](https://github.com/ariusbronte/VkNet.FluentCommands.GroupBot/wiki) for all features.
