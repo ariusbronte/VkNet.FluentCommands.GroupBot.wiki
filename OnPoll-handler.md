@@ -1,5 +1,5 @@
 # Basic usage
-Triggers a poll and responds with the word "poll ".
+Triggers a poll and responds with the word "poll".
 ``` C#
 commands.OnPoll("poll ");
 ```
