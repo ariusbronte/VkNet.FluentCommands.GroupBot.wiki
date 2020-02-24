@@ -1,7 +1,7 @@
 # Basic usage
 Triggers a poll and responds with the word "poll".
 ``` C#
-commands.OnPoll("poll ");
+commands.OnPoll("poll");
 ```
 Triggers a voice and and sends randomly from the array word.
 ``` C#
